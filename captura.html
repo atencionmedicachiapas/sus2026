@@ -4,18 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ab202d">
-<title>Captura Asambleas SUS</title>
+<title>Captura · Consultorios SUS</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest-captura.json">
 <style>html,body{margin:0;height:100%;background:#f5f4f2}iframe{border:0;width:100%;height:100%;display:block}</style>
 </head>
 <body>
-<iframe id="app" title="Captura Asambleas SUS" allow="clipboard-write"></iframe>
+<iframe id="app" title="Captura · Consultorios SUS"></iframe>
 <script>
-  // URL de la implementación de Apps Script
   const EXEC_URL = 'https://script.google.com/macros/s/AKfycbwrEp7lH4Sawx79z03d-ssWRLm1U1RDLarMecmPaJ0_VJD7kC5tyfLQvx3KJuGM7vUb/exec';
-  // Enlace por jurisdicción: captura.html?j=III
   const j = new URLSearchParams(location.search).get('j') || '';
   document.getElementById('app').src = EXEC_URL + '?p=captura' + (j ? '&j=' + encodeURIComponent(j) : '');
 </script>

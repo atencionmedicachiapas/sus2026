@@ -1,6 +1,6 @@
 {
-  "name": "Seguimiento Asambleas SUS",
-  "short_name": "Asambleas SUS",
+  "name": "Implementación Consultorios SUS",
+  "short_name": "Implementaci",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",

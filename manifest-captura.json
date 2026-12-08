@@ -1,6 +1,6 @@
 {
-  "name": "Captura Asambleas SUS",
-  "short_name": "Captura SUS",
+  "name": "Captura · Consultorios SUS",
+  "short_name": "Captura",
   "start_url": "./captura.html",
   "display": "standalone",
   "background_color": "#ffffff",
